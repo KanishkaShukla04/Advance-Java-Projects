@@ -1,9 +1,7 @@
 import java.util.*;
-
 class Student {
     String name;
     ArrayList<Double> grades;
-
     Student(String name) {
         this.name = name;
         this.grades = new ArrayList<>();
@@ -27,11 +25,9 @@ class Student {
         return Collections.min(grades);
     }
 }
-
 public class StudentGradeManager {
     static ArrayList<Student> students = new ArrayList<>();
     static Scanner sc = new Scanner(System.in);
-
     public static void main(String[] args) {
         while (true) {
             System.out.println("1 Add Student");
@@ -53,7 +49,6 @@ public class StudentGradeManager {
         String name = sc.nextLine();
         students.add(new Student(name));
     }
-
     static void addGrade() {
         String name = sc.nextLine();
         double grade = sc.nextDouble();
